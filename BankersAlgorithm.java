@@ -2,8 +2,7 @@
  * ============================================================
  *  Banker's Algorithm – Deadlock Avoidance
  *  System: University Registration System
- *  Course: Operating Systems | Phase 3 | Group 12
- *  Members: Odai Al-Khalaileh | Nathem Al-khawaldeh | Mostafa Al-zaarer
+ *  Author: Odai Al-Khalaileh
  * ============================================================
  *
  *  NOTE:
@@ -555,7 +554,7 @@ public class BankersAlgorithm {
     public static void main(String[] args) {
         System.out.println("====================================================");
         System.out.println("       BANKER'S ALGORITHM - DEADLOCK AVOIDANCE");
-        System.out.println("       University Registration System | Group 12");
+        System.out.println("       University Registration System");
         System.out.println("====================================================");
 
         int choice;
