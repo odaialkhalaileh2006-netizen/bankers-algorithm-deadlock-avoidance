@@ -33,7 +33,7 @@ The program simulates how an OS can safely allocate resources among competing pr
 ```
 ====================================================
        BANKER'S ALGORITHM - DEADLOCK AVOIDANCE
-       University Registration System | Group 12
+       University Registration System
 ====================================================
 
   =============================
@@ -86,13 +86,9 @@ BankersAlgorithm.java   # Single-file implementation
 └── main / interactiveMenu     # Menu-driven entry point
 ```
 
-## Authors
+## Author
 
-Course: Operating Systems | Phase 3 | Group 12
-
-- Odai Al-Khalaileh
-- Nathem Al-khawaldeh
-- Mostafa Al-zaarer
+Odai Al-Khalaileh
 
 ## License
 
